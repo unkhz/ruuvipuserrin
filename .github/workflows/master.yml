@@ -82,7 +82,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
 
       - name: Install yq
-        uses: mikefarah/yq@f2944b823f84906a127dbd29e4c2a3e60c4e550e # master
+        uses: mikefarah/yq@bb231cbac3b8809f1304271c1c906b5d48eee51f # master
         with:
           cmd: yq --version
 
